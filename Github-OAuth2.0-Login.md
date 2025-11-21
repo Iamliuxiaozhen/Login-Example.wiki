@@ -1,6 +1,6 @@
 # 文章概述
 这篇文章告诉你如何接入Github的OAuth2.0登录，并赋予接入教程。属于非Github官方的接入Github-OAuth2.0文档。
->[!tips]
+> [!TIP]
 >本教程正在更新中，尚未完成。
 # 官方文档
 官方文档（中文版本）：[https://docs.github.com/zh/apps/oauth-apps/building-oauth-apps/authorizing-oauth-apps](https://docs.github.com/zh/apps/oauth-apps/building-oauth-apps/authorizing-oauth-apps)
@@ -10,7 +10,7 @@
 >[!warning]
 >请注意，Github官方建议考虑创建的是Github APP，而非Github OAuth。本教程仍然教给你使用OAuth接入的方式。至于Github APP接入的方式看后续。
 
->[!tips]
+> [!TIP]
 >特别提示，在组织下创建Github-OAuth2.0 APP的页面可能与在个人页面创建Github OAuth2.0的页面不太一样。（至少显示方式是不一样的）
 
 导航到以下页面（英文）
